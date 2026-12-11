@@ -383,6 +383,7 @@ document.querySelectorAll('.vid').forEach(function(c){
     var d=document.createElement('div');d.id='aviso-nav';
     d.innerHTML=(ios?'Para pagar con <b>Apple Pay</b>, ábrela en <b>Safari</b>: toca <b>···</b> arriba a la derecha → <b>Abrir en el navegador</b>.'
                     :'Para pagar con <b>Google Pay</b>, ábrela en <b>Chrome</b>: toca <b>⋮</b> arriba a la derecha → <b>Abrir en el navegador</b>.')
+      +(ios?'<a id="abrir-safari" href="x-safari-https://elporquedeto.com/" style="display:inline-block;margin-left:8px;border-radius:999px;background:#0a0a0c;color:#c8ff3c;font:800 13px Inter,system-ui,sans-serif;padding:7px 14px;text-decoration:none">Abrir en Safari</a>':'<a id="abrir-chrome" href="intent://elporquedeto.com/#Intent;scheme=https;package=com.android.chrome;end" style="display:inline-block;margin-left:8px;border-radius:999px;background:#0a0a0c;color:#c8ff3c;font:800 13px Inter,system-ui,sans-serif;padding:7px 14px;text-decoration:none">Abrir en Chrome</a>')
       +'<button type="button">Copiar enlace</button>';
     d.style.display='block';
     document.body.insertBefore(d,document.body.firstChild);
