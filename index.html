@@ -178,13 +178,13 @@ footer a{color:var(--texto)}
   <div class="lado-planes">
     <p class="antetitulo" style="margin-bottom:14px">Elige tu skill</p>
     <div class="mini-planes">
-        <a class="mini" href="https://elporquedeto.gumroad.com/l/faoybr?wanted=true" data-gumroad-overlay-checkout="true">
+        <a class="mini" href="https://pay.hotmart.com/F108915637C?checkoutMode=10">
           <span class="mn">Skill Vídeos</span>
           <span class="mc">39 €</span>
           <span class="md">Crea tus vídeos automáticamente.</span>
           <span class="mb">Lo quiero</span>
         </a>
-        <a class="mini top" href="https://elporquedeto.gumroad.com/l/koveu?wanted=true" data-gumroad-overlay-checkout="true">
+        <a class="mini top" href="https://pay.hotmart.com/R108915704B?checkoutMode=10">
           <span class="etq">El que uso yo</span>
           <span class="mn">Piloto automático</span>
           <span class="mc">89 €</span>
@@ -246,7 +246,7 @@ footer a{color:var(--texto)}
           <li><b>Estilo animado</b> propio, sin fotos de pago</li>
           <li><b>Guía de instalación</b> paso a paso</li>
         </ul>
-        <a class="btn borde ancho" href="https://elporquedeto.gumroad.com/l/faoybr?wanted=true" data-gumroad-overlay-checkout="true">Quiero Skill Vídeos</a>
+        <a class="btn borde ancho" href="https://pay.hotmart.com/F108915637C?checkoutMode=10">Quiero Skill Vídeos</a>
       </div>
       <div class="plan top">
         <div class="nombre">Piloto automático <span class="etq">El que uso yo</span></div>
@@ -261,7 +261,7 @@ footer a{color:var(--texto)}
           <li class="mas"><b>Mide qué funciona</b> y lo repite</li>
           <li class="mas"><b>Guía</b> para conectar tus cuentas</li>
         </ul>
-        <a class="btn ancho" href="https://elporquedeto.gumroad.com/l/koveu?wanted=true" data-gumroad-overlay-checkout="true">Quiero el Piloto automático</a>
+        <a class="btn ancho" href="https://pay.hotmart.com/R108915704B?checkoutMode=10">Quiero el Piloto automático</a>
       </div>
     </div>
     <p class="necesitas">🧰 <b style="color:var(--texto)">Qué necesitas:</b> tu IA (Claude Code o Codex, con un plan de pago) y ElevenLabs para la voz. Para publicar solo, tu app de Meta y una cuenta gratis de GitHub.</p>
@@ -365,7 +365,7 @@ document.querySelectorAll('.vid').forEach(function(c){
 })();
 </script>
 <!-- 11-12-2026: dentro de Instagram/Facebook no sale Apple Pay (el navegador interno de Meta no lo permite).
-     Aviso para abrir en Safari/Chrome y, en móvil, compra en la página de Gumroad (no en ventana superpuesta). -->
+     Aviso para abrir en Safari/Chrome y, en móvil, compra en la página de pago (no en ventana superpuesta). -->
 <style>
 #aviso-nav{display:none;position:sticky;top:0;z-index:999;background:#c8ff3c;color:#0a0a0c;font:700 15px/1.35 Inter,system-ui,sans-serif;padding:12px 16px;text-align:center}
 #aviso-nav b{font-weight:900}#aviso-nav button{margin-left:8px;border:0;border-radius:999px;background:#0a0a0c;color:#c8ff3c;font:800 13px Inter,system-ui,sans-serif;padding:7px 14px}
@@ -376,7 +376,7 @@ document.querySelectorAll('.vid').forEach(function(c){
   var dentro=/Instagram|FBAN|FBAV|FB_IAB|FBIOS|Messenger|TikTok|musical_ly|Bytedance/i.test(ua);
   var ios=/iPhone|iPad|iPod/i.test(ua);
   var movil=ios||/Android/i.test(ua);
-  if(movil){ // en móvil, la página de Gumroad a pantalla completa (mejor para Apple Pay / Google Pay)
+  if(movil){ // en móvil, la página de pago a pantalla completa (mejor para Apple Pay / Google Pay)
     document.querySelectorAll('a[data-gumroad-overlay-checkout]').forEach(function(a){a.removeAttribute('data-gumroad-overlay-checkout');});
   }
   if(dentro){
@@ -394,6 +394,5 @@ document.querySelectorAll('.vid').forEach(function(c){
   }
 })();
 </script>
-<script src="https://gumroad.com/js/gumroad.js"></script>
 </body>
 </html>
