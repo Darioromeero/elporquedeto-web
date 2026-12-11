@@ -65,6 +65,11 @@ section{padding:90px 0}
 .pago-nota{color:var(--suave);font-size:.95rem;margin:14px 0 0}
 .pago-nota a{color:var(--lima)}
 .mosaico{columns:3;column-gap:14px}
+.mosaico.ancho{columns:6;margin-top:30px}
+.galeria{padding-top:10px}
+.lado-planes .mini-planes{margin-top:0}
+.lado-planes .mini{padding:26px 20px}
+.lado-planes .mini .mc{font-size:3rem}
 .mosaico .vid{break-inside:avoid;margin-bottom:14px}
 .vid{position:relative;border-radius:22px;overflow:hidden;background:#000;cursor:pointer;aspect-ratio:9/16;display:block}
 .vid img,.vid video{width:100%;height:100%;object-fit:cover;display:block}
@@ -135,8 +140,11 @@ footer a{color:var(--texto)}
 
 @media (max-width:860px){
   .heroe .env,.dos,.planes{grid-template-columns:1fr}
+  .mosaico.ancho{columns:2}
+  .heroe .env{gap:8px}
   .heroe{padding-top:36px}
-  .datos,.pasos{grid-template-columns:1fr}
+  .pasos{grid-template-columns:1fr}
+  .datos{grid-template-columns:1fr 1fr;gap:10px}
   .mosaico{margin-top:10px}
   .dos{gap:10px}
   .plan.top{order:-1}
@@ -166,24 +174,35 @@ footer a{color:var(--texto)}
       <span class="pildora ocultar-movil"><span class="punto"></span>Instagram y YouTube</span>
       <span class="pildora ocultar-movil"><span class="punto r"></span>Sin salir en cámara</span>
     </div>
-    <div class="mini-planes">
-      <a class="mini" href="https://elporquedeto.gumroad.com/l/faoybr?wanted=true" data-gumroad-overlay-checkout="true">
-        <span class="mn">Skill Vídeos</span>
-        <span class="mc">39 €</span>
-        <span class="md">Crea tus vídeos automáticamente.</span>
-        <span class="mb">Lo quiero</span>
-      </a>
-      <a class="mini top" href="https://elporquedeto.gumroad.com/l/koveu?wanted=true" data-gumroad-overlay-checkout="true">
-        <span class="etq">El que uso yo</span>
-        <span class="mn">Piloto automático</span>
-        <span class="mc">89 €</span>
-        <span class="md">Crea los vídeos y además publica y gestiona tu Instagram por ti.</span>
-        <span class="mb">Lo quiero</span>
-      </a>
-    </div>
-    <p class="pago-nota">Pago único · acceso inmediato · <a href="#precios">ver qué incluye cada uno</a></p>
   </div>
-  <div class="mosaico">
+  <div class="lado-planes">
+    <p class="antetitulo" style="margin-bottom:14px">Elige tu skill</p>
+    <div class="mini-planes">
+        <a class="mini" href="https://elporquedeto.gumroad.com/l/faoybr?wanted=true" data-gumroad-overlay-checkout="true">
+          <span class="mn">Skill Vídeos</span>
+          <span class="mc">39 €</span>
+          <span class="md">Crea tus vídeos automáticamente.</span>
+          <span class="mb">Lo quiero</span>
+        </a>
+        <a class="mini top" href="https://elporquedeto.gumroad.com/l/koveu?wanted=true" data-gumroad-overlay-checkout="true">
+          <span class="etq">El que uso yo</span>
+          <span class="mn">Piloto automático</span>
+          <span class="mc">89 €</span>
+          <span class="md">Crea los vídeos y además publica y gestiona tu Instagram por ti.</span>
+          <span class="mb">Lo quiero</span>
+        </a>
+      </div>
+      <p class="pago-nota">Pago único · acceso inmediato · <a href="#precios">ver qué incluye cada uno</a></p>
+  </div>
+</div></div>
+
+<section class="galeria">
+  <div class="env centro">
+    <p class="antetitulo">Hechos con la skill</p>
+    <h2>Toca uno y <span class="lima">míralo.</span></h2>
+  </div>
+  <div class="env">
+  <div class="mosaico ancho">
     <div class="vid" data-src="videos/permiso-hospital-B.mp4"><img src="img/permiso-hospital-B.jpg" alt=""><span class="play"></span></div>
     <div class="vid" data-src="videos/sarten-aceite-A.mp4"><img src="img/sarten-aceite-A.jpg" alt=""><span class="play"></span></div>
     <div class="vid" data-src="videos/lavadora-60-A.mp4"><img src="img/lavadora-60-A.jpg" alt=""><span class="play"></span></div>
@@ -191,7 +210,8 @@ footer a{color:var(--texto)}
     <div class="vid" data-src="videos/whatsapp-jefe-A.mp4"><img src="img/whatsapp-jefe-A.jpg" alt="" loading="lazy"><span class="play"></span></div>
     <div class="vid" data-src="videos/olla-fuera-A.mp4"><img src="img/olla-fuera-A.jpg" alt="" loading="lazy"><span class="play"></span></div>
   </div>
-</div></div>
+  </div>
+</section>
 
 <section>
   <div class="env centro">
@@ -200,7 +220,10 @@ footer a{color:var(--texto)}
     <div class="datos">
       <div class="dato"><b>+870 mil</b><span>visualizaciones en un solo reel</span></div>
       <div class="dato"><b>+2.700 %</b><span>de seguidores en un día</span></div>
+      <div class="dato"><b>+20 mil</b><span>veces compartido un solo vídeo</span></div>
+      <div class="dato"><b>×150</b><span>más vistas solo cambiando el texto del principio</span></div>
       <div class="dato"><b>3 al día</b><span>vídeos nuevos, sin tocar un editor</span></div>
+      <div class="dato"><b>0 €</b><span>en anuncios: todo crecimiento orgánico</span></div>
     </div>
     <p class="nota">Datos públicos de @elporquedeto. No te prometemos vistas: te damos el sistema y el formato.</p>
   </div>
@@ -318,7 +341,7 @@ footer a{color:var(--texto)}
   <p><a href="privacidad.html">Privacidad</a> · <a href="condiciones.html">Condiciones</a></p>
 </footer>
 
-<div class="barra oculta" id="barra"><a class="btn" href="#precios">Quiero la skill · desde 39 €</a></div>
+<div class="barra" id="barra"><a class="btn" href="#precios">Quiero la skill · desde 39 €</a></div>
 
 <script>
 document.querySelectorAll('.vid').forEach(function(c){
@@ -340,9 +363,6 @@ document.querySelectorAll('.vid').forEach(function(c){
   function siguiente(){fases.forEach(function(x){x.classList.remove('on')});i=(i+1)%frases.length;escribir(frases[i],0)}
   escribir(frases[0],0);
 })();
-(function(){var b=document.getElementById('barra'),m=document.querySelector('.mini-planes');
-if(!('IntersectionObserver' in window)){b.classList.remove('oculta');return}
-new IntersectionObserver(function(e){var r=e[0];b.classList.toggle('oculta',r.isIntersecting||r.boundingClientRect.top>0)}).observe(m);})();
 </script>
 <script src="https://gumroad.com/js/gumroad.js"></script>
 </body>
