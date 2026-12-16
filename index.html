@@ -322,13 +322,13 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;font-size:.84rem;co
   </div>
   <div>
     <div class="planes-mini">
-      <a class="pm" href="https://pay.hotmart.com/F108915637C?checkoutMode=10">
+      <a class="pm" data-boton="arriba" href="https://pay.hotmart.com/F108915637C?checkoutMode=10">
         <span class="n">Skill Vídeos</span>
         <span class="c">39 €<small>pago único</small></span>
         <span class="d">Crea tus vídeos automáticamente.</span>
         <span class="btn lleno b">Lo quiero</span>
       </a>
-      <a class="pm top" href="https://pay.hotmart.com/R108915704B?checkoutMode=10">
+      <a class="pm top" data-boton="arriba" href="https://pay.hotmart.com/R108915704B?checkoutMode=10">
         <span class="sello">El que uso yo</span>
         <span class="n">Piloto automático</span>
         <span class="c">89 €<small>pago único</small></span>
@@ -523,7 +523,7 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;font-size:.84rem;co
         <div class="n">Skill Vídeos</div>
         <div class="d">Para crear tus vídeos con tu IA.</div>
         <div class="c">39 €<small>pago único</small></div>
-        <a class="btn lleno ancho" href="https://pay.hotmart.com/F108915637C?checkoutMode=10">Quiero Skill Vídeos</a>
+        <a class="btn lleno ancho" data-boton="precios" href="https://pay.hotmart.com/F108915637C?checkoutMode=10">Quiero Skill Vídeos</a>
         <div class="seguro">Pago seguro con Hotmart</div>
         <ul>
           <li>La skill completa para Claude Code o Codex</li>
@@ -538,7 +538,7 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;font-size:.84rem;co
         <div class="n">Piloto automático</div>
         <div class="d">Los vídeos y además todo funcionando solo.</div>
         <div class="c">89 €<small>pago único</small></div>
-        <a class="btn claro ancho" href="https://pay.hotmart.com/R108915704B?checkoutMode=10">Quiero el Piloto automático</a>
+        <a class="btn claro ancho" data-boton="precios" href="https://pay.hotmart.com/R108915704B?checkoutMode=10">Quiero el Piloto automático</a>
         <div class="seguro">Pago seguro con Hotmart</div>
         <ul>
           <li>Todo lo de Skill Vídeos</li>
@@ -597,7 +597,7 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;font-size:.84rem;co
 
 <div class="barra"><div class="env">
   <span class="txt"><b>Skill de El Porqué de Tó</b> · pago único, acceso inmediato</span>
-  <a class="btn lleno" href="https://pay.hotmart.com/F108915637C?checkoutMode=10">Quiero la skill · desde 39 €</a>
+  <a class="btn lleno" data-boton="barra" href="https://pay.hotmart.com/F108915637C?checkoutMode=10">Quiero la skill · desde 39 €</a>
 </div></div>
 
 <script>
@@ -648,6 +648,7 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;font-size:.84rem;co
   }else{sub.forEach(function(s){s.classList.add('visto')});animarDemo()}
 })();
 </script>
+<script src="medir.js"></script>
 
 </body>
 </html>
