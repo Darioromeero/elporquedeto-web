@@ -79,6 +79,23 @@ nav .sep{width:1px;height:18px;background:var(--linea2)}
 .pm .sello{position:absolute;top:-10px;right:14px;font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;background:var(--rosa);color:#fff;border-radius:999px;padding:3px 9px}
 .planes-nota{color:var(--suave);font-size:.82rem;margin:14px 2px 0;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .planes-nota a{color:var(--texto);border-bottom:1px solid var(--linea2)}
+.planes-nota .gar{color:var(--lima)}
+
+/* mírala de verdad + coste mensual */
+.mira{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center;margin-top:84px}
+.mira .clip{max-width:300px;width:100%}
+.mira .clip .sonido{white-space:nowrap;left:50%;right:auto;transform:translateX(-50%);bottom:16px;height:36px;font-size:.8rem;padding:0 14px;background:rgba(11,11,13,.72)}
+.mira h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
+.coste{margin-top:30px;background:var(--panel);border:1px solid var(--linea);border-radius:16px;padding:20px 22px;max-width:520px}
+.coste h3{font-size:.95rem;margin-bottom:10px}
+.coste .linea{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid var(--linea);font-size:.9rem;color:var(--suave)}
+.coste .linea b{color:var(--texto);font-weight:500;white-space:nowrap}
+.coste .tot{border-top:1px solid var(--linea2);padding-top:12px;margin-top:4px;color:var(--texto)}
+.coste .tot b{color:var(--lima)}
+.coste .peq{color:var(--tenue);font-size:.76rem;margin:12px 0 0;line-height:1.45}
+.garantia{display:flex;gap:12px;align-items:flex-start;margin-top:16px;max-width:520px;color:var(--suave);font-size:.9rem}
+.garantia i{flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--lima);color:var(--lima);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:.8rem}
+.garantia b{color:var(--texto);font-weight:500}
 
 /* ventana demo */
 .demo-cap{margin:70px 0 18px}
@@ -260,6 +277,8 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;font-size:.84rem;co
   .pm{padding:16px 14px 14px}
   .pm .c{font-size:1.9rem}
   .demo-cap{margin:56px 0 14px}
+  .mira{grid-template-columns:1fr;gap:28px;margin-top:56px}
+  .mira .clip{max-width:260px;margin:0 auto}
   .ventana{grid-template-columns:1fr;min-height:0}
   .centro-chat{border-right:0}
   .hilo{padding:20px 16px}
@@ -336,11 +355,28 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;font-size:.84rem;co
         <span class="btn claro b">Lo quiero</span>
       </a>
     </div>
-    <p class="planes-nota"><span>Acceso inmediato · pago seguro con Hotmart</span><a href="#precios">Qué incluye cada uno</a></p>
+    <p class="planes-nota"><span>Acceso inmediato · <span class="gar">garantía de 15 días</span> · pago seguro con Hotmart</span><a href="#precios">Qué incluye cada uno</a></p>
   </div>
 </div>
 
 <div class="env">
+  <div class="mira">
+    <div class="clip" style="background-image:url(img/permiso-hospital-B.jpg)" data-loop="videos/bucle/permiso-hospital-B.mp4" data-full="videos/permiso-hospital-B.mp4"><span class="sonido">Míralo con sonido</span></div>
+    <div>
+      <p class="etiqueta">Un vídeo de verdad, tal cual lo entrega</p>
+      <h2>Esto sale de una frase.<br><span class="gris">Sin editar nada.</span></h2>
+      <p class="sub">Guion, voz, dibujos y subtítulos: lo hizo la IA con la skill y se subió así a @elporquedeto.</p>
+<div class="coste">
+<h3>Lo que pagas aparte cada mes (no es para mí: son tus herramientas)</h3>
+<div class="linea"><span>Tu IA: Claude Pro o ChatGPT Plus (para Codex)</span><b>≈ 22-23 €</b></div>
+<div class="linea"><span>La voz: ElevenLabs, plan Starter (≈ 30 vídeos al mes)</span><b>desde ≈ 6 $</b></div>
+<div class="linea"><span>Instagram, YouTube, TikTok y GitHub</span><b>0 €</b></div>
+<div class="linea tot"><span>Total para empezar</span><b>≈ 30 €/mes</b></div>
+<p class="peq">Si ya pagas Claude o ChatGPT, solo te suma la voz. Para muchos vídeos al día (Piloto automático a tope) puede hacerte falta un plan mayor de la IA o de la voz. Precios orientativos de cada servicio en diciembre de 2026; pueden cambiar.</p>
+</div>
+<div class="garantia"><i>15</i><span><b>Garantía de 15 días.</b> Si no te sirve, pides la devolución desde Hotmart en esos 15 días y te devuelven el dinero.</span></div>
+    </div>
+  </div>
   <p class="etiqueta demo-cap">Así se ve: le pides un vídeo a tu IA y te lo devuelve hecho</p>
   <div class="ventana sube-al-ver" id="demo">
     <aside class="lado">
@@ -516,7 +552,8 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;font-size:.84rem;co
       <p class="etiqueta">Precio</p>
       <h2>Un solo pago.<br><span class="gris">Sin cuotas.</span></h2>
       <p class="sub">Pagas una vez y es tuyo. Sin suscripciones ni sorpresas.</p>
-      <p class="necesitas"><b>Qué necesitas:</b> tu IA (Claude Code o Codex, con un plan de pago) y ElevenLabs para la voz. Para publicar solo, tu app de Meta y una cuenta gratis de GitHub.</p>
+      <p class="necesitas"><b>Qué necesitas:</b> tu IA (Claude Code o Codex, con un plan de pago, ≈ 22-23 €/mes) y ElevenLabs para la voz (desde ≈ 6 $/mes). Para publicar solo, tu app de Meta y una cuenta gratis de GitHub.</p>
+<div class="garantia"><i>15</i><span><b>Garantía de 15 días.</b> Si no te sirve, pides la devolución desde Hotmart en esos 15 días y te devuelven el dinero.</span></div>
     </div>
     <div class="planes">
       <div class="plan">
@@ -524,7 +561,7 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;font-size:.84rem;co
         <div class="d">Para crear tus vídeos con tu IA.</div>
         <div class="c">39 €<small>pago único</small></div>
         <a class="btn lleno ancho" data-boton="precios" href="https://pay.hotmart.com/F108915637C?checkoutMode=10">Quiero Skill Vídeos</a>
-        <div class="seguro">Pago seguro con Hotmart</div>
+        <div class="seguro">Pago seguro con Hotmart · garantía de 15 días</div>
         <ul>
           <li>La skill completa para Claude Code o Codex</li>
           <li>Guiones con gancho: plantilla, fórmulas y ejemplos</li>
@@ -539,7 +576,7 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;font-size:.84rem;co
         <div class="d">Los vídeos y además todo funcionando solo.</div>
         <div class="c">89 €<small>pago único</small></div>
         <a class="btn claro ancho" data-boton="precios" href="https://pay.hotmart.com/R108915704B?checkoutMode=10">Quiero el Piloto automático</a>
-        <div class="seguro">Pago seguro con Hotmart</div>
+        <div class="seguro">Pago seguro con Hotmart · garantía de 15 días</div>
         <ul>
           <li>Todo lo de Skill Vídeos</li>
           <li class="mas">Busca virales y crea los vídeos cada noche</li>
@@ -561,7 +598,8 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;font-size:.84rem;co
     </div>
     <div class="faq">
       <details><summary>¿Qué es exactamente lo que compro?</summary><p>Una skill: instrucciones, plantillas y scripts que le enseñan a tu IA a hacer los vídeos como los hago yo. No es una app ni una suscripción.</p></details>
-      <details><summary>¿Necesito pagar algo más?</summary><p>Tu plan de Claude o de ChatGPT (para Codex) y tu plan de ElevenLabs para la voz. Instagram, YouTube y GitHub son gratis.</p></details>
+      <details><summary>¿Necesito pagar algo más?</summary><p>Sí, tus herramientas, que se pagan aparte a cada empresa: tu plan de Claude o de ChatGPT para Codex (unos 22-23 € al mes) y ElevenLabs para la voz (desde unos 6 $ al mes, da para unos 30 vídeos). En total, unos 30 € al mes para empezar. Instagram, YouTube y GitHub son gratis.</p></details>
+      <details><summary>¿Y si no me sirve?</summary><p>Tienes 15 días de garantía. Pides la devolución desde Hotmart (con el enlace del correo de la compra) y te devuelven el dinero.</p></details>
       <details><summary>¿Funciona con la versión gratis de Claude?</summary><p>No. Necesitas un plan de pago que permita usar Claude Code.</p></details>
       <details><summary>¿Y con Codex en vez de Claude?</summary><p>Sí. La skill funciona con Claude Code y con Codex de ChatGPT. La guía explica cómo instalarla en los dos.</p></details>
       <details><summary>¿Tengo que saber programar o editar vídeo?</summary><p>No. Hablas con tu IA en español y ella hace el trabajo. Solo conectas tus cuentas una vez siguiendo la guía.</p></details>
@@ -596,7 +634,7 @@ footer{border-top:1px solid var(--linea);padding:56px 0 40px;font-size:.84rem;co
 </footer>
 
 <div class="barra"><div class="env">
-  <span class="txt"><b>Skill de El Porqué de Tó</b> · pago único, acceso inmediato</span>
+  <span class="txt"><b>Skill de El Porqué de Tó</b> · pago único, acceso inmediato, garantía de 15 días</span>
   <a class="btn lleno" data-boton="barra" href="https://pay.hotmart.com/F108915637C?checkoutMode=10">Quiero la skill · desde 39 €</a>
 </div></div>
 
